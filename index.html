@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZL Store - Mods de Carros</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0b0f1a;
+  color:white;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(90deg,#0d6efd,#001f54);
+  padding:20px;
+  text-align:center;
+  font-size:28px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:40px 20px;
+  background:#111827;
+}
+
+.hero h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#9ca3af;
+}
+
+/* PRODUTOS */
+.container{
+  padding:30px;
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+  gap:20px;
+}
+
+.produto{
+  background:#111827;
+  border-radius:14px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(13,110,253,0.15);
+  transition:0.25s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.produto:hover{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 0 30px rgba(13,110,253,0.35);
+}
+
+.produto img{
+  width:100%;
+  border-radius:10px;
+}
+
+.nome{
+  font-size:18px;
+  margin:12px 0 6px;
+  font-weight:bold;
+}
+
+.preco{
+  color:#60a5fa;
+  font-size:20px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.tag{
+  font-size:12px;
+  background:#0d6efd;
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:20px;
+  margin-bottom:8px;
+}
+
+/* BOTÃO */
+button{
+  background:#0d6efd;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.2s;
+  width:100%;
+}
+
+button:hover{
+  background:#0b5ed7;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+  color:#9ca3af;
+  margin-top:30px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🚗 ZL Store — Mods de Carros
+</header>
+
+<section class="hero">
+  <h1>Os melhores carros mods para seu jogo</h1>
+  <p>Qualidade premium • Instalação fácil • Entrega imediata</p>
+</section>
+
+<section class="container">
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">BMW M4 Competition</div>
+  <div class="preco">R$ 19,90</div>
+  <button onclick="comprar('BMW M4 Competition')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Lamborghini Huracán</div>
+  <div class="preco">R$ 24,90</div>
+  <button onclick="comprar('Lamborghini Huracán')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Toyota Supra MK4</div>
+  <div class="preco">R$ 17,90</div>
+  <button onclick="comprar('Toyota Supra MK4')">Comprar Mod</button>
+</div>
+
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Audi RS6 Avant</div>
+  <div class="preco">R$ 21,90</div>
+  <button onclick="comprar('Audi RS6 Avant')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Nissan GTR R35</div>
+  <div class="preco">R$ 23,90</div>
+  <button onclick="comprar('Nissan GTR R35')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Porsche 911 Turbo S</div>
+  <div class="preco">R$ 26,90</div>
+  <button onclick="comprar('Porsche 911 Turbo S')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Ferrari F8 Tributo</div>
+  <div class="preco">R$ 29,90</div>
+  <button onclick="comprar('Ferrari F8 Tributo')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">McLaren 720S</div>
+  <div class="preco">R$ 27,90</div>
+  <button onclick="comprar('McLaren 720S')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Chevrolet Camaro ZL1</div>
+  <div class="preco">R$ 18,90</div>
+  <button onclick="comprar('Chevrolet Camaro ZL1')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Dodge Challenger SRT</div>
+  <div class="preco">R$ 19,90</div>
+  <button onclick="comprar('Dodge Challenger SRT')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Bugatti Chiron</div>
+  <div class="preco">R$ 34,90</div>
+  <button onclick="comprar('Bugatti Chiron')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Mercedes AMG GT</div>
+  <div class="preco">R$ 25,90</div>
+  <button onclick="comprar('Mercedes AMG GT')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Ford Mustang GT</div>
+  <div class="preco">R$ 17,90</div>
+  <button onclick="comprar('Ford Mustang GT')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Honda Civic Type R</div>
+  <div class="preco">R$ 16,90</div>
+  <button onclick="comprar('Honda Civic Type R')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Subaru WRX STI</div>
+  <div class="preco">R$ 18,90</div>
+  <button onclick="comprar('Subaru WRX STI')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Mazda RX-7 VeilSide</div>
+  <div class="preco">R$ 22,90</div>
+  <button onclick="comprar('Mazda RX-7 VeilSide')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Koenigsegg Jesko</div>
+  <div class="preco">R$ 39,90</div>
+  <button onclick="comprar('Koenigsegg Jesko')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Pagani Huayra</div>
+  <div class="preco">R$ 33,90</div>
+  <button onclick="comprar('Pagani Huayra')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Tesla Model S Plaid</div>
+  <div class="preco">R$ 20,90</div>
+  <button onclick="comprar('Tesla Model S Plaid')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Volkswagen Golf GTI</div>
+  <div class="preco">R$ 15,90</div>
+  <button onclick="comprar('Volkswagen Golf GTI')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Range Rover Sport</div>
+  <div class="preco">R$ 23,90</div>
+  <button onclick="comprar('Range Rover Sport')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">GTA V</div>
+  <div class="nome">Jeep Grand Cherokee</div>
+  <div class="preco">R$ 19,90</div>
+  <button onclick="comprar('Jeep Grand Cherokee')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">BMW X6M</div>
+  <div class="preco">R$ 24,90</div>
+  <button onclick="comprar('BMW X6M')">Comprar Mod</button>
+</div>
+
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Koenigsegg Jesko</div>
+  <div class="preco">R$ 39,90</div>
+  <button onclick="comprar('Koenigsegg Jesko')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Pagani Huayra BC</div>
+  <div class="preco">R$ 38,90</div>
+  <button onclick="comprar('Pagani Huayra BC')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Bugatti Chiron</div>
+  <div class="preco">R$ 42,90</div>
+  <button onclick="comprar('Bugatti Chiron')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Bugatti Divo</div>
+  <div class="preco">R$ 44,90</div>
+  <button onclick="comprar('Bugatti Divo')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">McLaren 720S</div>
+  <div class="preco">R$ 34,90</div>
+  <button onclick="comprar('McLaren 720S')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">McLaren P1</div>
+  <div class="preco">R$ 41,90</div>
+  <button onclick="comprar('McLaren P1')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Porsche 911 Turbo S</div>
+  <div class="preco">R$ 33,90</div>
+  <button onclick="comprar('Porsche 911 Turbo S')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Porsche Taycan Turbo</div>
+  <div class="preco">R$ 28,90</div>
+  <button onclick="comprar('Porsche Taycan Turbo')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Nissan GT-R R35</div>
+  <div class="preco">R$ 26,90</div>
+  <button onclick="comprar('Nissan GT-R R35')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Mazda RX-7 Veilside</div>
+  <div class="preco">R$ 24,90</div>
+  <button onclick="comprar('Mazda RX-7 Veilside')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Honda Civic Type R</div>
+  <div class="preco">R$ 21,90</div>
+  <button onclick="comprar('Honda Civic Type R')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Toyota Corolla GR</div>
+  <div class="preco">R$ 20,90</div>
+  <button onclick="comprar('Toyota Corolla GR')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Hyundai Veloster N</div>
+  <div class="preco">R$ 19,90</div>
+  <button onclick="comprar('Hyundai Veloster N')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Chevrolet Corvette C8</div>
+  <div class="preco">R$ 32,90</div>
+  <button onclick="comprar('Chevrolet Corvette C8')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Ford GT 2017</div>
+  <div class="preco">R$ 35,90</div>
+  <button onclick="comprar('Ford GT 2017')">Comprar Mod</button>
+</div>
+
+<!-- ✅ agora sim completou o pack -->
+
+
+</section>
+
+
+<section class="hero">
+  <h1>🏠 Casas Premium para seu jogo</h1>
+  <p>Mansões • Apartamentos • Casas RP • Entrega imediata</p>
+</section>
+
+<section class="container">
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Mansão Beverly Hills</div>
+  <div class="preco">R$ 39,90</div>
+  <button onclick="comprar('Mansão Beverly Hills')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Casa Moderna Luxo</div>
+  <div class="preco">R$ 34,90</div>
+  <button onclick="comprar('Casa Moderna Luxo')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Cobertura Premium</div>
+  <div class="preco">R$ 44,90</div>
+  <button onclick="comprar('Cobertura Premium')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Favela RP Completa</div>
+  <div class="preco">R$ 29,90</div>
+  <button onclick="comprar('Favela RP Completa')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Apartamento Luxuoso</div>
+  <div class="preco">R$ 27,90</div>
+  <button onclick="comprar('Apartamento Luxuoso')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Casa Praia Malibu</div>
+  <div class="preco">R$ 36,90</div>
+  <button onclick="comprar('Casa Praia Malibu')">Comprar Mod</button>
+</div>
+
+</section>
+
+<section class="hero">
+  <h1>✈️ Aviões Premium para seu jogo</h1>
+  <p>Jatos • Aviões militares • Helicópteros • Entrega imediata</p>
+</section>
+
+<section class="container">
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Boeing 737 Comercial</div>
+  <div class="preco">R$ 49,90</div>
+  <button onclick="comprar('Boeing 737 Comercial')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Airbus A320</div>
+  <div class="preco">R$ 47,90</div>
+  <button onclick="comprar('Airbus A320')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Jato Executivo Gulfstream</div>
+  <div class="preco">R$ 44,90</div>
+  <button onclick="comprar('Jato Executivo Gulfstream')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">F-22 Raptor</div>
+  <div class="preco">R$ 54,90</div>
+  <button onclick="comprar('F-22 Raptor')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Helicóptero Police Maverick</div>
+  <div class="preco">R$ 39,90</div>
+  <button onclick="comprar('Helicóptero Police Maverick')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Helicóptero Resgate</div>
+  <div class="preco">R$ 37,90</div>
+  <button onclick="comprar('Helicóptero Resgate')">Comprar Mod</button>
+</div>
+
+</section>
+
+<section class="hero">
+  <h1>🏍️ Motos Premium para seu jogo</h1>
+  <p>Esportivas • Street • Off-road • Entrega imediata</p>
+</section>
+
+<section class="container">
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Yamaha R1</div>
+  <div class="preco">R$ 19,90</div>
+  <button onclick="comprar('Yamaha R1')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Yamaha MT-07</div>
+  <div class="preco">R$ 17,90</div>
+  <button onclick="comprar('Yamaha MT-07')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Honda CBR 1000RR</div>
+  <div class="preco">R$ 21,90</div>
+  <button onclick="comprar('Honda CBR 1000RR')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Honda XRE 300</div>
+  <div class="preco">R$ 16,90</div>
+  <button onclick="comprar('Honda XRE 300')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Kawasaki Ninja H2</div>
+  <div class="preco">R$ 24,90</div>
+  <button onclick="comprar('Kawasaki Ninja H2')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Kawasaki Z1000</div>
+  <div class="preco">R$ 20,90</div>
+  <button onclick="comprar('Kawasaki Z1000')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">BMW S1000RR</div>
+  <div class="preco">R$ 23,90</div>
+  <button onclick="comprar('BMW S1000RR')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">BMW GS 1250</div>
+  <div class="preco">R$ 22,90</div>
+  <button onclick="comprar('BMW GS 1250')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Ducati Panigale V4</div>
+  <div class="preco">R$ 25,90</div>
+  <button onclick="comprar('Ducati Panigale V4')">Comprar Mod</button>
+</div>
+
+<div class="produto">
+  <img src="https://via.placeholder.com/300x200">
+  <div class="tag">FiveM</div>
+  <div class="nome">Harley-Davidson Iron 883</div>
+  <div class="preco">R$ 18,90</div>
+  <button onclick="comprar('Harley-Davidson Iron 883')">Comprar Mod</button>
+</div>
+
+</section>
+<footer>
+© 2026 ZL Store — Mods de Jogos
+</footer>
+
+<script>
+function comprar(produto){
+  let numero = "5583982220563"; // coloque seu WhatsApp
+  let mensagem = encodeURIComponent(
+    "🔥 Olá! Quero comprar este mod de carro: " + produto + " (ZL Store)"
+  );
+  window.open(`https://wa.me/${numero}?text=${mensagem}`, "_blank");
+}
+</script>
+
+</body>
+</html>
